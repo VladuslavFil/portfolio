@@ -167,8 +167,33 @@ ul {
   background-position: center;
   background-attachment: fixed; /* Ефект паралаксу */
   background-repeat: no-repeat;
-
+  transition: background-image 0.5s ease;
   position: relative; /* Для накладення */
+}
+
+.light-theme .hero {
+  /* Шлях до денної картинки */
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)),
+    url("los-angeles-downtown-buildings-day.png");
+}
+
+/* Світлий варіант скляного блоку в Hero */
+.light-theme .hero-content {
+  background-color: rgba(248, 250, 252, 0.7);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Зміна кольору тексту в Hero для світлої теми */
+.light-theme .hero-title {
+  color: #1e293b;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .hero-subtitle {
+  color: #334155;
+  text-shadow: none;
+  opacity: 1;
 }
 
 .hero-content {
