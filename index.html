@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Портфоліо Fullstack розробника Vlad Fil. Розробка та оптимізація веб-портфоліо."
+    />
+    <meta
+      name="keywords"
+      content="Vlad Fil, Fullstack Developer, Lviv, Web Development, Portfolio, HTML, CSS, JavaScript"
+    />
+    <meta name="author" content="Vlad Fil" />
+    <title>Vlad Fil | Fullstack Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="dark-theme">
+    <header class="header">
+      <nav class="container nav">
+        <div class="logo">Vlad.<span>Fil</span></div>
+
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link">Головна</a></li>
+          <li><a href="#about" class="nav-link">Про мене</a></li>
+          <li><a href="#skills" class="nav-link">Навички</a></li>
+          <li><a href="#projects" class="nav-link">Проєкти</a></li>
+          <li><a href="#contact" class="nav-link">Контакти</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            id="theme-toggle"
+            class="theme-btn"
+            aria-label="Переключити тему"
+          >
+            <span class="icon">🌙</span>
+          </button>
+          <div class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section">
+        <div class="container hero-content">
+          <h1 class="hero-title">Fullstack Developer</h1>
+          <p class="hero-subtitle">
+            Створюю ефективні та сучасні веб-рішення з акцентом на
+            продуктивність.
+          </p>
+          <a href="#projects" class="btn primary-btn">Мої роботи</a>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">Про мене</h2>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                Motivated Fullstack Developer with solid knowledge of web
+                technologies and hands-on experience gained through team
+                projects at IT School GoIT. Skilled in creating responsive web
+                applications, implementing interactive functionality, and
+                collaborating in Agile teams. Strong attention to detail,
+                problem-solving mindset, and readiness to grow as a professional
+                developer.
+              </p>
+              <ul class="personal-info">
+                <li><strong>Локація:</strong> Lviv, Ukraine</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section bg-alt">
+        <div class="container">
+          <h2 class="section-title">Навички</h2>
+          <div class="skills-container">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML / CSS</span><span>95%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" data-skill="95%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript</span><span>85%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" data-skill="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>React / Node.js</span><span>80%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" data-skill="80%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Git / GitHub / REST API</span><span>90%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" data-skill="90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title">Проєкти</h2>
+
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Всі</button>
+            <button class="filter-btn" data-filter="team">Командні</button>
+            <button class="filter-btn" data-filter="personal">Особисті</button>
+          </div>
+
+          <div id="projects-grid" class="projects-grid"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section bg-alt">
+        <div class="container">
+          <h2 class="section-title">Зв'язок</h2>
+          <div class="contact-wrapper">
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <input type="text" id="name" placeholder="Ваше ім'я" required />
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Ваш Email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  rows="5"
+                  placeholder="Ваше повідомлення"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn primary-btn">Відправити</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section bg-alt">
+      <div class="container footer-content">
+        <div class="footer-contact-grid">
+          <div class="footer-btn-group">
+            <a
+              href="https://github.com/VladuslavFil"
+              target="_blank"
+              class="social-btn"
+            >
+              <img
+                src="github-svgrepo-com.svg"
+                alt="GitHub Logo"
+                class="social-icon"
+              />
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <div class="footer-btn-group">
+            <a
+              href="https://www.linkedin.com/in/vladyslavfil/"
+              target="_blank"
+              class="social-btn"
+            >
+              <img
+                src="linkedin-svgrepo-com.svg"
+                alt="LinkedIn Logo"
+                class="social-icon"
+              />
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <div class="footer-btn-group">
+            <a href="tel:+380688211752" class="social-btn">
+              <img
+                src="phone-call-svgrepo-com.svg"
+                alt="Phone Icon"
+                class="social-icon phone-icon"
+              />
+              <span>+38 068 821 1752</span>
+            </a>
+          </div>
+
+          <div class="footer-btn-group">
+            <a href="mailto:vlad.fil.mobile@gmail.com" class="social-btn">
+              <img
+                src="email-1-svgrepo-com.svg"
+                alt="Email Icon"
+                class="social-icon"
+              />
+              <span>vlad.fil.mobile@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom-text">
+          <p>&copy; 2026 Vlad Fil. Всі права захищені.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div id="project-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
