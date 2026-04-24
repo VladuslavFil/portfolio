@@ -27,8 +27,8 @@ const projectsData = [
     description: "Менеджер завдань з використанням LocalStorage.",
     fullDescription:
       "Особистий проєкт для планування дня. Реалізовано додавання, видалення та збереження списку справ у пам'яті браузера користувача.",
-    github: "#",
-    live: "#",
+    github: "https://github.com/VladuslavFil/portfolio",
+    live: "https://vladuslavfil.github.io/portfolio/",
   },
 ];
 
