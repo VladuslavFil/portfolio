@@ -143,12 +143,19 @@
           <div class="contact-wrapper">
             <form id="contact-form" class="contact-form">
               <div class="form-group">
-                <input type="text" id="name" placeholder="Ваше ім'я" required />
+                <input
+                  type="text"
+                  id="name"
+                  name="username"
+                  placeholder="Ваше ім'я"
+                  required
+                />
               </div>
               <div class="form-group">
                 <input
                   type="email"
                   id="email"
+                  name="email"
                   placeholder="Ваш Email"
                   required
                 />
@@ -156,6 +163,7 @@
               <div class="form-group">
                 <textarea
                   id="message"
+                  name="message"
                   rows="5"
                   placeholder="Ваше повідомлення"
                   required
