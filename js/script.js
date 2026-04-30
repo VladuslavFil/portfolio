@@ -24,9 +24,9 @@ const projectsData = [
     id: 3,
     title: "Personal Dashboard",
     type: "personal",
-    description: "Менеджер завдань з використанням LocalStorage.",
+    description: "Personal portfolio.",
     fullDescription:
-      "Особистий проєкт для планування дня. Реалізовано додавання, видалення та збереження списку справ у пам'яті браузера користувача.",
+      "Особистий портфоліо для демонстрації моїх проектів та навичок.",
     github: "https://github.com/VladuslavFil/portfolio",
     live: "https://vladuslavfil.github.io/portfolio/",
   },
